@@ -62,8 +62,8 @@ string notaFinalLetra (int media)
 
 
 Console.WriteLine("Student Final Scores:");
-Console.WriteLine($"Sophia : {sophiaSoma} {notaFinalLetra(sophiaSoma)}");
-Console.WriteLine($"Nicolas : {nicolasSoma} {notaFinalLetra(nicolasSoma)}");
-Console.WriteLine($"Zahirah : {zahirahSoma} {notaFinalLetra(zahirahSoma)}"); 
-Console.WriteLine($"Jeong :  {jeongSoma} {notaFinalLetra(jeongSoma)}");
-
+Console.WriteLine("Student\t\t\tGrade\n");
+Console.WriteLine($"Sophia :\t\t {sophiaSoma} \t{notaFinalLetra(sophiaSoma)}");
+Console.WriteLine($"Nicolas : \t\t{nicolasSoma} \t{notaFinalLetra(nicolasSoma)}");
+Console.WriteLine($"Zahirah : \t\t{zahirahSoma} \t{notaFinalLetra(zahirahSoma)}"); 
+Console.WriteLine($"Jeong :  \t\t{jeongSoma} \t{notaFinalLetra(jeongSoma)}");
